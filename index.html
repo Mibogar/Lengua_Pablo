@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lengua — Pablo</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>Lengua — Pablo</h1>
+    <div class="scorebox">
+      <span>✅ <strong id="scoreOk">0</strong></span>
+      <span>❌ <strong id="scoreKo">0</strong></span>
+    </div>
+  </header>
+
+  <main class="app">
+
+    <!-- HOME -->
+    <section id="home" class="view active">
+      <h2>Elige un módulo</h2>
+      <div class="grid">
+        <button class="big" data-go="bv">b / v</button>
+        <button class="big" data-go="recursos">Recursos literarios</button>
+        <button class="big" data-go="conj">Conjugaciones</button>
+      </div>
+    </section>
+
+    <!-- BV -->
+    <section id="bv" class="view">
+      <h2>b / v</h2>
+      <div class="card">
+        <div class="prompt" id="bvPrompt">Cargando…</div>
+        <div class="row">
+          <button class="choice" id="btnB">b</button>
+          <button class="choice" id="btnV">v</button>
+        </div>
+        <div class="feedback" id="bvFeedback"></div>
+        <button class="secondary" id="bvNext">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section id="recursos" class="view">
+      <h2>Recursos literarios</h2>
+      <div class="card">
+        <div class="prompt" id="recText">Cargando…</div>
+        <div class="options" id="recOptions"></div>
+        <div class="feedback" id="recFeedback"></div>
+        <button class="secondary" id="recNext">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- CONJUGACIONES -->
+    <section id="conj" class="view">
+      <h2>Conjugaciones</h2>
+      <p>(Este módulo lo activaremos después)</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <button class="secondary" data-go="home">Inicio</button>
+    <button class="danger" id="resetScore">Reiniciar marcador</button>
+  </footer>
+
+  <script src="./app.js?v=1" defer></script>
+</body>
+</html>

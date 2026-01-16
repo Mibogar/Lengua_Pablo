@@ -1,0 +1,402 @@
+[
+  {
+    "word": "baca",
+    "pattern": "_aca",
+    "missing": "b"
+  },
+  {
+    "word": "bailar",
+    "pattern": "_ailar",
+    "missing": "b"
+  },
+  {
+    "word": "bajar",
+    "pattern": "_ajar",
+    "missing": "b"
+  },
+  {
+    "word": "balón",
+    "pattern": "_alón",
+    "missing": "b"
+  },
+  {
+    "word": "barco",
+    "pattern": "_arco",
+    "missing": "b"
+  },
+  {
+    "word": "beber",
+    "pattern": "_eber",
+    "missing": "b"
+  },
+  {
+    "word": "beso",
+    "pattern": "_eso",
+    "missing": "b"
+  },
+  {
+    "word": "biblia",
+    "pattern": "_iblia",
+    "missing": "b"
+  },
+  {
+    "word": "bicicleta",
+    "pattern": "_icicleta",
+    "missing": "b"
+  },
+  {
+    "word": "bicho",
+    "pattern": "_icho",
+    "missing": "b"
+  },
+  {
+    "word": "boca",
+    "pattern": "_oca",
+    "missing": "b"
+  },
+  {
+    "word": "boda",
+    "pattern": "_oda",
+    "missing": "b"
+  },
+  {
+    "word": "botella",
+    "pattern": "_otella",
+    "missing": "b"
+  },
+  {
+    "word": "brazo",
+    "pattern": "_razo",
+    "missing": "b"
+  },
+  {
+    "word": "burbuja",
+    "pattern": "_urbuja",
+    "missing": "b"
+  },
+  {
+    "word": "buscar",
+    "pattern": "_uscar",
+    "missing": "b"
+  },
+  {
+    "word": "caballo",
+    "pattern": "ca_allo",
+    "missing": "b"
+  },
+  {
+    "word": "caber",
+    "pattern": "ca_er",
+    "missing": "b"
+  },
+  {
+    "word": "cabra",
+    "pattern": "ca_ra",
+    "missing": "b"
+  },
+  {
+    "word": "cubo",
+    "pattern": "cu_o",
+    "missing": "b"
+  },
+  {
+    "word": "deber",
+    "pattern": "de_er",
+    "missing": "b"
+  },
+  {
+    "word": "dibujar",
+    "pattern": "di_ujar",
+    "missing": "b"
+  },
+  {
+    "word": "doblar",
+    "pattern": "do_lar",
+    "missing": "b"
+  },
+  {
+    "word": "domingo",
+    "pattern": "domingo",
+    "missing": "v"
+  },
+  {
+    "word": "nube",
+    "pattern": "nu_e",
+    "missing": "b"
+  },
+  {
+    "word": "observar",
+    "pattern": "o_servar",
+    "missing": "b"
+  },
+  {
+    "word": "recibir",
+    "pattern": "reci_ir",
+    "missing": "b"
+  },
+  {
+    "word": "subir",
+    "pattern": "su_ir",
+    "missing": "b"
+  },
+  {
+    "word": "saber",
+    "pattern": "sa_er",
+    "missing": "b"
+  },
+  {
+    "word": "tabla",
+    "pattern": "ta_la",
+    "missing": "b"
+  },
+  {
+    "word": "tiburón",
+    "pattern": "ti_urón",
+    "missing": "b"
+  },
+  {
+    "word": "trabajo",
+    "pattern": "tra_ajo",
+    "missing": "b"
+  },
+  {
+    "word": "vaca",
+    "pattern": "_aca",
+    "missing": "v"
+  },
+  {
+    "word": "valle",
+    "pattern": "_alle",
+    "missing": "v"
+  },
+  {
+    "word": "vaso",
+    "pattern": "_aso",
+    "missing": "v"
+  },
+  {
+    "word": "vecino",
+    "pattern": "_ecino",
+    "missing": "v"
+  },
+  {
+    "word": "ventana",
+    "pattern": "_entana",
+    "missing": "v"
+  },
+  {
+    "word": "viaje",
+    "pattern": "_iaje",
+    "missing": "v"
+  },
+  {
+    "word": "vida",
+    "pattern": "_ida",
+    "missing": "v"
+  },
+  {
+    "word": "vivir",
+    "pattern": "_ivir",
+    "missing": "v"
+  },
+  {
+    "word": "volver",
+    "pattern": "_olver",
+    "missing": "v"
+  },
+  {
+    "word": "votar",
+    "pattern": "_otar",
+    "missing": "v"
+  },
+  {
+    "word": "avión",
+    "pattern": "a_ión",
+    "missing": "v"
+  },
+  {
+    "word": "lavar",
+    "pattern": "la_ar",
+    "missing": "v"
+  },
+  {
+    "word": "nieve",
+    "pattern": "nie_e",
+    "missing": "v"
+  },
+  {
+    "word": "lluvia",
+    "pattern": "llu_ia",
+    "missing": "v"
+  },
+  {
+    "word": "suave",
+    "pattern": "sua_e",
+    "missing": "v"
+  },
+  {
+    "word": "nuevo",
+    "pattern": "nue_o",
+    "missing": "v"
+  },
+  {
+    "word": "grave",
+    "pattern": "gra_e",
+    "missing": "v"
+  },
+  {
+    "word": "octavo",
+    "pattern": "octa_o",
+    "missing": "v"
+  },
+  {
+    "word": "borrador",
+    "pattern": "_orrador",
+    "missing": "b"
+  },
+  {
+    "word": "verano",
+    "pattern": "_erano",
+    "missing": "v"
+  },
+  {
+    "word": "abierto",
+    "pattern": "a_ierto",
+    "missing": "b"
+  },
+  {
+    "word": "broma",
+    "pattern": "_roma",
+    "missing": "b"
+  },
+  {
+    "word": "brillar",
+    "pattern": "_rillar",
+    "missing": "b"
+  },
+  {
+    "word": "valiente",
+    "pattern": "_aliente",
+    "missing": "v"
+  },
+  {
+    "word": "verdad",
+    "pattern": "_erdad",
+    "missing": "v"
+  },
+  {
+    "word": "banda",
+    "pattern": "_anda",
+    "missing": "b"
+  },
+  {
+    "word": "burla",
+    "pattern": "_urla",
+    "missing": "b"
+  },
+  {
+    "word": "viento",
+    "pattern": "_iento",
+    "missing": "v"
+  },
+  {
+    "word": "vigilante",
+    "pattern": "_igilante",
+    "missing": "v"
+  },
+  {
+    "word": "vigor",
+    "pattern": "_igor",
+    "missing": "v"
+  },
+  {
+    "word": "bodega",
+    "pattern": "_odega",
+    "missing": "b"
+  },
+  {
+    "word": "barba",
+    "pattern": "_arba",
+    "missing": "b"
+  },
+  {
+    "word": "breve",
+    "pattern": "_reve",
+    "missing": "b"
+  },
+  {
+    "word": "volverá",
+    "pattern": "_olverá",
+    "missing": "v"
+  },
+  {
+    "word": "viajero",
+    "pattern": "_iajero",
+    "missing": "v"
+  },
+  {
+    "word": "vincular",
+    "pattern": "_incular",
+    "missing": "v"
+  },
+  {
+    "word": "bebida",
+    "pattern": "_ebida",
+    "missing": "b"
+  },
+  {
+    "word": "bondad",
+    "pattern": "_ondad",
+    "missing": "b"
+  },
+  {
+    "word": "valorar",
+    "pattern": "_alorar",
+    "missing": "v"
+  },
+  {
+    "word": "visita",
+    "pattern": "_isita",
+    "missing": "v"
+  },
+  {
+    "word": "brote",
+    "pattern": "_rote",
+    "missing": "b"
+  },
+  {
+    "word": "bastón",
+    "pattern": "_astón",
+    "missing": "b"
+  },
+  {
+    "word": "volveremos",
+    "pattern": "_olveremos",
+    "missing": "v"
+  },
+  {
+    "word": "vivienda",
+    "pattern": "_ivienda",
+    "missing": "v"
+  },
+  {
+    "word": "bebé",
+    "pattern": "_ebé",
+    "missing": "b"
+  },
+  {
+    "word": "vértigo",
+    "pattern": "_értigo",
+    "missing": "v"
+  },
+  {
+    "word": "burbujear",
+    "pattern": "_urbujear",
+    "missing": "b"
+  },
+  {
+    "word": "volumen",
+    "pattern": "_olumen",
+    "missing": "v"
+  }
+]

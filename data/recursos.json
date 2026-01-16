@@ -1,0 +1,442 @@
+[
+  {
+    "text": "Decir que una cosa es otra para compararlas sin usar 'como'.",
+    "options": [
+      "Metáfora",
+      "Hipérbole",
+      "Símil"
+    ],
+    "answer": "Metáfora",
+    "mode": "teoría"
+  },
+  {
+    "text": "Comparar dos cosas usando 'como', 'igual que' o 'parece'.",
+    "options": [
+      "Personificación",
+      "Símil",
+      "Hipérbole"
+    ],
+    "answer": "Símil",
+    "mode": "teoría"
+  },
+  {
+    "text": "Dar cualidades o acciones humanas a animales u objetos.",
+    "options": [
+      "Símil",
+      "Hipérbole",
+      "Personificación"
+    ],
+    "answer": "Personificación",
+    "mode": "teoría"
+  },
+  {
+    "text": "Exagerar mucho una cosa para llamar la atención o expresar emoción.",
+    "options": [
+      "Símil",
+      "Hipérbole",
+      "Metáfora"
+    ],
+    "answer": "Hipérbole",
+    "mode": "teoría"
+  },
+  {
+    "text": "Sus dientes son perlas.",
+    "options": [
+      "Símil",
+      "Hipérbole",
+      "Metáfora"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "El tiempo es un ladrón.",
+    "options": [
+      "Metáfora",
+      "Personificación",
+      "Símil"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "Tu voz es música.",
+    "options": [
+      "Personificación",
+      "Metáfora",
+      "Símil"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "La ciudad es una jungla.",
+    "options": [
+      "Símil",
+      "Metáfora",
+      "Personificación"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "Sus palabras fueron cuchillos.",
+    "options": [
+      "Metáfora",
+      "Hipérbole",
+      "Símil"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "La noche es un manto.",
+    "options": [
+      "Metáfora",
+      "Personificación",
+      "Hipérbole"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "Tus ojos son estrellas.",
+    "options": [
+      "Metáfora",
+      "Símil",
+      "Personificación"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "El mar es un espejo.",
+    "options": [
+      "Metáfora",
+      "Símil",
+      "Hipérbole"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "La vida es un viaje.",
+    "options": [
+      "Símil",
+      "Personificación",
+      "Metáfora"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "El aula era un horno.",
+    "options": [
+      "Hipérbole",
+      "Símil",
+      "Metáfora"
+    ],
+    "answer": "Metáfora",
+    "mode": "práctica"
+  },
+  {
+    "text": "Corre como el viento.",
+    "options": [
+      "Símil",
+      "Hipérbole",
+      "Personificación"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Fuerte como un toro.",
+    "options": [
+      "Hipérbole",
+      "Símil",
+      "Personificación"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Brilla como el sol.",
+    "options": [
+      "Símil",
+      "Personificación",
+      "Metáfora"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Duro como una roca.",
+    "options": [
+      "Metáfora",
+      "Hipérbole",
+      "Símil"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Silencioso como un gato.",
+    "options": [
+      "Hipérbole",
+      "Personificación",
+      "Símil"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Rápido como un rayo.",
+    "options": [
+      "Símil",
+      "Hipérbole",
+      "Personificación"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Frío como el hielo.",
+    "options": [
+      "Personificación",
+      "Metáfora",
+      "Símil"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Dulce como la miel.",
+    "options": [
+      "Metáfora",
+      "Símil",
+      "Personificación"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Lento como una tortuga.",
+    "options": [
+      "Hipérbole",
+      "Símil",
+      "Metáfora"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "Claro como el agua.",
+    "options": [
+      "Hipérbole",
+      "Personificación",
+      "Símil"
+    ],
+    "answer": "Símil",
+    "mode": "práctica"
+  },
+  {
+    "text": "El sol sonríe.",
+    "options": [
+      "Hipérbole",
+      "Personificación",
+      "Metáfora"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "El viento susurra.",
+    "options": [
+      "Metáfora",
+      "Personificación",
+      "Hipérbole"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "La luna nos observa.",
+    "options": [
+      "Símil",
+      "Metáfora",
+      "Personificación"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "Las hojas bailan.",
+    "options": [
+      "Personificación",
+      "Símil",
+      "Metáfora"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "El reloj corre.",
+    "options": [
+      "Metáfora",
+      "Personificación",
+      "Hipérbole"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "La ciudad duerme.",
+    "options": [
+      "Símil",
+      "Hipérbole",
+      "Personificación"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "La lluvia canta.",
+    "options": [
+      "Metáfora",
+      "Símil",
+      "Personificación"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "El fuego devora la madera.",
+    "options": [
+      "Metáfora",
+      "Símil",
+      "Personificación"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "Las estrellas nos miran.",
+    "options": [
+      "Metáfora",
+      "Símil",
+      "Personificación"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "El libro habla.",
+    "options": [
+      "Símil",
+      "Hipérbole",
+      "Personificación"
+    ],
+    "answer": "Personificación",
+    "mode": "práctica"
+  },
+  {
+    "text": "Te lo he dicho mil veces.",
+    "options": [
+      "Hipérbole",
+      "Personificación",
+      "Símil"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Tengo tanta hambre que me comería un caballo.",
+    "options": [
+      "Hipérbole",
+      "Personificación",
+      "Metáfora"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Lloró un río de lágrimas.",
+    "options": [
+      "Personificación",
+      "Símil",
+      "Hipérbole"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Esperé una eternidad.",
+    "options": [
+      "Símil",
+      "Metáfora",
+      "Hipérbole"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Estoy muerto de cansancio.",
+    "options": [
+      "Hipérbole",
+      "Metáfora",
+      "Símil"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Había millones de personas.",
+    "options": [
+      "Metáfora",
+      "Símil",
+      "Hipérbole"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Me duele hasta el alma.",
+    "options": [
+      "Hipérbole",
+      "Metáfora",
+      "Personificación"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Pesaba una tonelada.",
+    "options": [
+      "Metáfora",
+      "Hipérbole",
+      "Personificación"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "Salté de alegría hasta el cielo.",
+    "options": [
+      "Hipérbole",
+      "Metáfora",
+      "Símil"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  },
+  {
+    "text": "No tengo ni un segundo libre.",
+    "options": [
+      "Hipérbole",
+      "Símil",
+      "Metáfora"
+    ],
+    "answer": "Hipérbole",
+    "mode": "práctica"
+  }
+]
